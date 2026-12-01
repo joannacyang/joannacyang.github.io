@@ -43,7 +43,7 @@ I am currently a Ph.D. candidate at [The Hong Kong Polytechnic University (PolyU
 
 - **[AAAI'27]** Jingrui Wang, Shuxin Li, **Chang Yang**, Xinrun Wang, Zhen Wang. [CARVE: An Efficient Exact Solver for Network Dismantling]().  
 
-- **[ACM TOIS]** Yilin Xiao, Chuang Zhou, Yujing Zhang, Qinggang Zhang, Su Dong, Shengyuan Chen, **Chang Yang**, Xiao Huang. [LAG: Logic-Augmented Generation from a Cartesian Perspective](https://arxiv.org/abs/2508.05509)
+- **[TOIS'26]** Yilin Xiao, Chuang Zhou, Yujing Zhang, Qinggang Zhang, Su Dong, Shengyuan Chen, **Chang Yang**, Xiao Huang. [LAG: Logic-Augmented Generation from a Cartesian Perspective](https://arxiv.org/abs/2508.05509)
 
 - **[NeurIPS'26]** **Chang Yang**, Xinrun Wang‡, Shuxin Li, Qinggang Zhang, Huachi Zhou, Zhuoyi Lin, Bo Li, Xiao Huang.  [Language Models Demand New Computer Science](). (Position Track)
 
