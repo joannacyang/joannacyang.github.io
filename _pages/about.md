@@ -42,7 +42,7 @@ I am currently a Ph.D. candidate at [The Hong Kong Polytechnic University (PolyU
 ## Published (First/Co-first Author):
 - **[ICLR'27]** **Chang Yang†**, Yujing Zhang†, Yilin Xiao, Luyao Zhuang, Shuxin Li, Xiao Huang, Bo An, Xinrun Wang‡. [Reasoning in Life: Can Language Agents Master Evolving Worlds?]().
 
-- **[TKDE'26]** **Chang Yang†**, Chuang Zhou†, Yilin Xiao†, Su Dong, Luyao Zhuang, Yujing Zhang, Zhu Wang, Zijin Hong, Zheng Yuan, Zhishang Xiang, Shengyuan Chen‡, Huachi Zhou‡, Qinggang Zhang‡, Ninghao Liu, Jinsong Su, Xinrun Wang, Yi Chang, Xiao Huang. [Graph-based Agent Memory: Taxonomy, Techniques, and Applications](https://arxiv.org/abs/2602.05665).
+- **[IEEE TKDE]** **Chang Yang†**, Chuang Zhou†, Yilin Xiao†, Su Dong, Luyao Zhuang, Yujing Zhang, Zhu Wang, Zijin Hong, Zheng Yuan, Zhishang Xiang, Shengyuan Chen‡, Huachi Zhou‡, Qinggang Zhang‡, Ninghao Liu, Jinsong Su, Xinrun Wang, Yi Chang, Xiao Huang. [Graph-based Agent Memory: Taxonomy, Techniques, and Applications](https://arxiv.org/abs/2602.05665).
 
 - **[NeurIPS'26]** **Chang Yang**, Xinrun Wang‡, Shuxin Li, Qinggang Zhang, Huachi Zhou, Zhuoyi Lin, Bo Li, Xiao Huang.  [Language Models Demand New Computer Science](https://openreview.net/pdf?id=OmubRAmSd7). (Position Track)
 
@@ -66,7 +66,7 @@ I am currently a Ph.D. candidate at [The Hong Kong Polytechnic University (PolyU
 
 - **[AAAI'27]** Jingrui Wang, Shuxin Li, **Chang Yang**, Xinrun Wang, Zhen Wang. [CARVE: An Efficient Exact Solver for Network Dismantling]().  
 
-- **[TOIS'26]** Yilin Xiao, Chuang Zhou, Yujing Zhang, Qinggang Zhang, Su Dong, Shengyuan Chen, **Chang Yang**, Xiao Huang. [LAG: Logic-Augmented Generation from a Cartesian Perspective](https://arxiv.org/abs/2508.05509)
+- **[ACM TOIS]** Yilin Xiao, Chuang Zhou, Yujing Zhang, Qinggang Zhang, Su Dong, Shengyuan Chen, **Chang Yang**, Xiao Huang. [LAG: Logic-Augmented Generation from a Cartesian Perspective](https://arxiv.org/abs/2508.05509)
 
 - **[EMNLP'26]** Yujing Zhang†, Huachi Zhou†, Ruochen Liu, Qinggang Zhang‡, Luyao Zhuang, Hao Chen, Zijin Hong, **Chang Yang**, Xiao Huang. [When Graphs Whisper: Graph Structure Serialization for Embedding Alignment in Cold-Start Recommendation](https://aclanthology.org/2026.emnlp-main.1470.pdf).
   
