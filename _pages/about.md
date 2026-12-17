@@ -22,7 +22,9 @@ redirect_from:
 I am currently a Ph.D. candidate at [The Hong Kong Polytechnic University (PolyU)](https://www.polyu.edu.hk/) under the supervision of [Prof. HUANG Xiao](https://www4.comp.polyu.edu.hk/~xiaohuang/index.html) with co-supervision by [Prof. CHUNG Fu Lai Korris](https://www.polyu.edu.hk/comp/people/academic-staff/prof-chung-fu-lai-korris/). Now, I am a visiting student at [Nanyang Technological University (NTU)](https://www.ntu.edu.sg/) under the supervision of [Prof. AN Bo](https://personal.ntu.edu.sg/boan/). Before that, I obtained my BEng from [Beihang University (BUAA)](https://www.buaa.edu.cn/) and MSc from [National University of Singapore (NUS)](https://nus.edu.sg/). My research interests include (Multi-Agent) Reinforcement Learning, Large Language Models (LLMs) Applications, and Fintech.
 
 # 🎉 News
-- [*2026.02*] Our survey on Graph-based Agent Memory is released. [[Paper](https://arxiv.org/abs/2602.05665)\|[Github](https://github.com/DEEP-PolyU/Awesome-GraphMemory)]
+- [*2026.12*] Our LifeWorld is accepted by ICLR'27.
+- [*2026.12*] Our survey on Graph-based Agent Memory is accepted by IEEE TKDE.
+- [*2026.09*] Our CSLM is accepted by NeurIPS'26.
 - [*2025.12*] I was awarded the competitive grant [ICRF](https://www.polyu.edu.hk/gs/current-students/polyu-phd-scholars-icrf/) (PolyU PhD Scholars International Collaborative Research Fellowship).
 - [*2025.04*] I passed the Ph.D. confirmation. Thanks to my supervisors and panel members [Prof. YIU Man Lung Ken](https://www.polyu.edu.hk/comp/people/academic-staff/prof-yiu-man-lung-ken/) and [Prof. LI Bo](https://www.polyu.edu.hk/comp/people/academic-staff/prof-li-bo/).
 
